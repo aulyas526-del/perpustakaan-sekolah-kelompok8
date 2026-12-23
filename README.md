@@ -10,4 +10,3 @@ Proyek UAS Mata Kuliah Aplikasi Mobile 1 - Program Studi Informatika, Universita
 1. Import file `database/schema.sql` ke MySQL.
 2. Jalankan `dart pub get`.
 3. Jalankan `dart run bin/main.dart`.
-4.
